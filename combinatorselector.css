@@ -1,0 +1,106 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: ProductSans;
+}
+
+@font-face{
+    font-family: ProductSans;
+    src: url(../../../assets/fonts/ProductSansRegular.ttf);
+}
+
+body{
+    padding: 20px;
+}
+
+#topic_heading{
+    font-size: 50px;
+}
+
+#parent_block{
+    width: 150px;
+    height: 150px;
+    background-color: purple;
+    cursor: pointer;
+}
+
+#child_block{
+    width: 50%;
+    height: 50%;
+    background-color: white;
+}
+
+/* child selector [>] */
+#parent_block:hover > #child_block{
+    background-color: gray;
+}
+
+#grand_parent_container{
+    width: 150px;
+    height: 150px;
+    background-color: orange;
+}
+
+#parent_container,
+#child_container,
+#grand_child_container{
+    width: 50%;
+    height: 50%;
+    cursor: pointer;
+}
+
+#parent_container{
+    background-color: black;
+}
+
+#child_container{
+    background-color: orange;
+}
+
+#grand_child_container{
+    background-color: black;
+}
+
+/* descendent selector [ ] */
+#grand_parent_container:hover #child_container{
+    background-color: gray;
+}
+
+#parent_container:hover #grand_child_container{
+    background-color: white;
+}
+
+.color_blocks{
+    width: 150px;
+    height: 150px;
+    float: left;
+    cursor: pointer;
+}
+
+#red_color_block{
+    background-color: red;
+}
+
+#navy_color_block{
+    background-color: navy;
+}
+
+#orange_color_block{
+    background-color: orange;
+}
+
+#white_color_block{
+    background-color: white;
+}
+
+#green_color_block{
+    background-color: green;
+}
+
+/* adjacent sibling selector [+] */
+/* general sibling selector [~] */
+#red_color_block:hover + #navy_color_block,
+#navy_color_block:hover ~ #orange_color_block{
+    background-color: black;
+}
